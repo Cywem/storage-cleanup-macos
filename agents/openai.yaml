@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Storage Cleanup"
+  short_description: "Audit and safely clean Mac storage"
+  default_prompt: "Use $storage-cleanup-macos to audit my Mac storage, propose only safe deletions, and wait for approval before deleting anything."
