@@ -8,21 +8,6 @@ It is designed to:
 - categorize findings by safety
 - require explicit approval before deleting anything
 
-## Is it safe to publish?
-
-Yes, this version is safe to publish.
-
-Why:
-- no API keys
-- no secrets
-- no personal absolute paths baked into the skill logic
-- no destructive auto-delete behavior on first run
-- no repo-specific code dependencies
-
-Important:
-- the skill can delete files only after a user explicitly approves exact targets
-- users should still review proposed deletions before approving them
-
 ## Folder Structure
 
 ```text
@@ -114,38 +99,6 @@ It should ask for approval before deleting anything.
 - Need quick reclaim from caches and temp files
 - Need audit of Chrome, VS Code, Discord, Docker, Xcode, or Node artifacts
 - Need report before deletion
-
-## Publishing to GitHub
-
-Recommended options:
-
-1. Put this folder directly in a repo, for example:
-
-```text
-skills/storage-cleanup-macos/
-```
-
-2. Or create a dedicated repo containing only this skill.
-
-Suggested repo name:
-
-```text
-codex-skill-storage-cleanup-macos
-```
-
-## Share With Others
-
-Receiver installs by copying folder into:
-
-```text
-~/.codex/skills/storage-cleanup-macos
-```
-
-Then they can use:
-
-```text
-$storage-cleanup-macos
-```
 
 ## Notes
 
